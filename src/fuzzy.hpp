@@ -6,9 +6,9 @@
 
 struct FuzzyMatch
 {
-  bool matched{false};
-  int score{0};
-  std::vector<size_t> indices;
+	bool matched{false};
+	int score{0};
+	std::vector<size_t> indices;
 };
 
 [[nodiscard]] FuzzyMatch

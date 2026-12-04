@@ -28,7 +28,7 @@ static bool
 overlaps(const std::vector<Range> &ranges, size_t begin, size_t end)
 {
 	return std::ranges::any_of(ranges, [&](const Range &range) {
-			return begin < range.end && range.begin < end;
+		return begin < range.end && range.begin < end;
 	});
 }
 
