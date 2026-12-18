@@ -7,7 +7,7 @@ C++23 · Vendored `FTXUI` · Tmux, Docker & SSH in one keystroke.
 
 </div>
 
-https://github.com/user-attachments/assets/7a01bf72-0a10-4782-bd14-d618cc15e220
+https://github.com/user-attachments/assets/9ae8de8f-17be-4158-8c8a-8e316e1c948c
 
 ---
 
